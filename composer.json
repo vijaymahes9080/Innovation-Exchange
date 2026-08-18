@@ -1,4 +1,7 @@
 {
+    "name": "vijaymahes/memory-graph",
+    "description": "Memory Graph project",
+    "type": "project",
     "authors": [
         {
             "name": "Vijay Mahes",
