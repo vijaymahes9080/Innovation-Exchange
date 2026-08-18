@@ -12,84 +12,125 @@
 
 ---
 
-## 🌟 Key Platform Capabilities
+## 🎨 System Dashboard & Interface Overview
 
-```text
-                    INNOVATION EXCHANGE
-                           │
-        ┌──────────────────┼──────────────────┐
-        ↓                  ↓                  ↓
-     STUDENTS           COLLEGES           COMPANIES
-        │                  │                  │
-   Publish Ideas       Showcase Labs      Discover Talent
-   Upload Projects     Collaborate         Sponsor Projects
-   Build Teams         Research            Recruit Students
-   Find Mentors        Partnerships        Solve Problems
-        │                  │                  │
-        └──────────────────┼──────────────────┘
-                           ↓
-                       INVESTORS
-                           │
-                    Discover Projects
-                    Evaluate Startups
-                    Invest / Fund
-                           ↓
-                     AI MATCHING
-                           │
-        ┌──────────────────┼──────────────────┐
-        ↓                  ↓                  ↓
-      Talent             Funding          Collaboration
-```
-
-### 1. 🎓 Student Innovation Passport
-- **Passport ID**: Unique verified digital identifier (e.g. `PASS-IN-2026-9080`).
-- **Verified Builder Metrics**: Projects, Innovations, Research Papers, GitHub Repos, Patents, Hackathons, Skills Matrix.
-- **Trust & Verification Matrix**: Student, College, Project Demo, GitHub, Faculty, Patent, Research, and Company verified badges.
-
-### 2. ⚡ AI Innovation Scoring & Explainability
-- Multi-vector AI evaluation engine scoring across 6 key metrics:
-  - **Technical Innovation** (0–100)
-  - **Market Potential** (0–100)
-  - **Social Impact** (0–100)
-  - **Scalability** (0–100)
-  - **Implementation** (0–100)
-  - **Research Strength** (0–100)
-- **Transparent Score Explainability**: Provides clear, non-opaque reasoning explaining *why* each score was assigned.
-
-### 3. 💼 Enterprise Company Discovery Portal
-- Natural language query search (*"Find students working on computer vision for agriculture"*).
-- Direct company action triggers: **Hire Builder**, **Sponsor Pilot**, **Share Dataset**, **Offer Internship**, **Acquire / License IP**.
-
-### 4. 📈 Investor Opportunity Dashboard
-- Deal discovery interface for VCs, Angels, and Grant Providers.
-- Filter by Sector (Agriculture AI, Healthcare IoT, Climate Tech, EdTech), Stage (`PROTOTYPE`, `MVP`, `PILOT`), Funding Range, and Verified IP / Patents.
-
-### 5. 🏛️ College Collaboration & Shared Lab Network
-- Inter-university laboratory map (NVIDIA H100 DGX Nodes, Multispectral cameras, RF analyzers).
-- Faculty research lead contacts, joint hackathons, and shared dataset repositories.
-
-### 6. 🤖 AI Matching Engine Simulator
-- Real-time RAG compatibility matcher connecting Student Projects ↔ Corporate Challenges ↔ VC Funds ↔ College Labs with match percentages and compatibility reasons.
-
-### 7. 🕸️ Interactive Innovation Knowledge Graph
-- Canvas-based visualizer connecting *Ideas ↔ Students ↔ Colleges ↔ Companies ↔ Challenges ↔ Research ↔ Investors* with node drag, zoom, entity filters, and relationship inspection drawers.
-
-### 8. 🏆 Company Challenge Marketplace
-- Industry problem statements with cash rewards (e.g. ₹1,00,000 reward + Pilot opportunity), requirement tags, and student solution submitter.
-
-### 9. 🔥 Trending Innovations Feed
-- Zero-noise professional builder network feed tracking views, stars, collaboration requests, and company interest tags.
+![Innovation Exchange Hero Dashboard](docs/assets/hero_dashboard.png)
 
 ---
 
-## 🛠️ Technology Stack & Architecture
+## 🏛️ Ecosystem Flow Architecture
 
-- **Frontend Framework**: React 18 with TypeScript 5
-- **Build Tooling**: Vite 6
-- **Styling**: Tailwind CSS 3.4 & Vanilla CSS Glassmorphism
+```mermaid
+graph TD
+    subgraph Core Ecosystem
+        S[Students - Passport & Code]
+        C[Colleges - Labs & Research]
+        E[Companies - Challenges & Hiring]
+        I[Investors - Seed Funding & IP]
+    end
+
+    S -->|Publish Project & Passport| Engine[AI Matching & Scoring Engine]
+    C -->|Share Equipment & Research| Engine
+    E -->|Sponsor Challenge & Datasets| Engine
+    I -->|Evaluate Startups & Grants| Engine
+
+    Engine -->|Technical Score 86/100| Out1[Verified Enterprise Talent]
+    Engine -->|94% Match Compatibility| Out2[Pilot & Grant Contracts]
+    Engine -->|Knowledge Linkages| Out3[Inter-University Research Map]
+```
+
+---
+
+## 🌟 Core System Modules
+
+### 1. 🎓 Student Innovation Passport
+
+```text
+Vijay Mahes (PASS-IN-2026-9080)
+──────────────────────────────────────────────────────────
+Projects: 8     Innovations: 5     Research Papers: 2
+Repos: 12       Patents: 1         Hackathons: 6
+Skills: AI/ML • YOLOv8 • IoT • RAG Pipelines • MERN Stack
+Badges: ✓ Student  ✓ College  ✓ GitHub  ✓ Patent  ✓ Research
+```
+
+![Student Builder & AI Agritech Drone](https://images.unsplash.com/photo-1508614589041-895b88991e3e?auto=format&fit=crop&q=80&w=1200)
+
+*Instead of a traditional resume, companies see **what the student has actually built**.*
+
+---
+
+### 2. ⚡ AI Innovation Scoring & Transparent Explainability
+
+When a student submits an innovation, the system computes a multi-vector AI score:
+
+```text
+┌─────────────────────────────────────────────────────────┐
+│ Technical Innovation       86/100                       │
+│ Market Potential           91/100                       │
+│ Social Impact              88/100                       │
+│ Scalability                82/100                       │
+│ Implementation             79/100                       │
+│ Research Strength          90/100                       │
+├─────────────────────────────────────────────────────────┤
+│ Overall AI Score           86/100                       │
+└─────────────────────────────────────────────────────────┘
+```
+
+> **Explainability:** The platform provides transparent rationale detailing *why* each score was assigned (e.g. *"High technical score due to sub-50ms YOLOv8 quantization on low-cost Jetson hardware combined with dual-spectrum foliage imagery"*).
+
+---
+
+### 3. 💼 Enterprise Company Discovery Portal
+
+![Enterprise Technology Discovery](https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=1200)
+
+Companies search using natural language prompts:
+
+> *"Find students working on computer vision for precision agriculture."*
+
+**Direct Action Triggers:**
+- 👤 **Hire Builder**
+- 🤝 **Sponsor Pilot**
+- 📊 **Share Dataset / API**
+- 🎓 **Offer Internship**
+- 💰 **Acquire / License IP**
+
+---
+
+### 4. 📈 Investor Opportunity Dashboard & Compliance
+
+![Investor Deal Room](https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&q=80&w=1200)
+
+Filters for VCs, Angels, and Grant Providers:
+- **Sectors**: Agriculture AI (₹15L), Healthcare IoT (₹25L), Climate Tech (₹40L), EdTech (₹10L)
+- **Filters**: Stage (`PROTOTYPE`, `MVP`, `PILOT`), Funding Range, Social Impact Score, and Verified Patent status.
+
+---
+
+### 5. 🕸️ Innovation Knowledge Graph
+
+```mermaid
+graph LR
+    Vijay[Vijay Mahes] -->|BUILT| Project[AI Crop Disease Detection]
+    Project -->|DEVELOPED_AT| Lab[NIT Autonomous Perception Lab]
+    Project -->|SOLVES| Challenge[AgroTech Challenge #1042]
+    Company[AgroTech Industries] -->|SPONSORED| Challenge
+    Project -->|MATCHED_FOR| Investor[Vanguard Agritech Fund]
+    Project -->|VALIDATED_BY| Paper[IEEE Foliar Research 2025]
+```
+
+Visualizing connected innovation networks: Ideas ↔ Students ↔ Colleges ↔ Companies ↔ Challenges ↔ Research ↔ Investors.
+
+---
+
+## 🛠️ Technology Stack
+
+- **Frontend**: React 18, TypeScript 5, Vite 6
+- **Styling**: Tailwind CSS 3.4, Custom Glassmorphism
 - **Iconography**: Lucide React
-- **Graph Visualizer**: Custom HTML5 Canvas 2D Force-Directed Graph Engine
-- **Search & AI**: In-browser vector query and RAG matching engine
+- **Graph Visualizer**: Custom HTML5 Canvas 2D Engine & Mermaid Markdown
+- **Engine**: In-Browser Vector & RAG Matching Engine
 
 ---
 
@@ -99,31 +140,28 @@
 # 1. Clone repository
 git clone https://github.com/vijaymahes9080/Innovation-Exchange.git
 
-# 2. Navigate to project directory
-cd Innovation-Exchange
-
-# 3. Install dependencies
+# 2. Install dependencies
 npm install
 
-# 4. Launch local development server
+# 3. Launch local dev server
 npm run dev
 
-# 5. Build for production
+# 4. Build production bundle
 npm run build
 ```
 
 ---
 
-## 📂 Repository Core Files
+## 📂 Core Files & Documentation
 
-- [`README.md`](file:///d:/intership/in/README.md) — Comprehensive project overview and architecture specs
+- [`README.md`](file:///d:/intership/in/README.md) — Comprehensive documentation with interactive diagrams & visual mockups
 - [`LICENSE`](file:///d:/intership/in/LICENSE) — Official MIT License file
-- [`.gitignore`](file:///d:/intership/in/.gitignore) — Production-grade Git ignore patterns
+- [`.gitignore`](file:///d:/intership/in/.gitignore) — Optimized Git ignore rules
 
 ---
 
-## 📄 License & Author
+## 📄 Author & License
 
-- **Lead Author & Developer**: Vijay Mahes ([Vijaypradhap2004@gmail.com](mailto:Vijaypradhap2004@gmail.com))
+- **Lead Innovator**: Vijay Mahes ([Vijaypradhap2004@gmail.com](mailto:Vijaypradhap2004@gmail.com))
 - **Institution**: National Institute of Technology
 - **License**: [MIT License](LICENSE)
