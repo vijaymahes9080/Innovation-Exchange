@@ -1,16 +1,49 @@
 # 🚀 Innovation Exchange — National Innovation Infrastructure Platform
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![Build Status](https://img.shields.io/badge/Build-Passing-emerald.svg)](#-quick-start)
+[![React](https://img.shields.io/badge/React-18-cyan.svg)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5-blue.svg)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-6-purple.svg)](https://vitejs.dev/)
+
 > **Students build. Companies discover. Investors fund. Colleges collaborate.**
 
-Innovation Exchange is a national-scale innovation marketplace and multi-dimensional knowledge graph transforming academic projects into verified enterprise innovations, seed investment deals, and inter-university research partnerships.
+**Innovation Exchange** is a national-scale innovation marketplace and multi-dimensional knowledge graph designed to transition academic projects into verified enterprise innovations, seed investment deals, and inter-university research partnerships.
 
 ---
 
-## 🌟 Core Ecosystem Features
+## 🌟 Key Platform Capabilities
+
+```text
+                    INNOVATION EXCHANGE
+                           │
+        ┌──────────────────┼──────────────────┐
+        ↓                  ↓                  ↓
+     STUDENTS           COLLEGES           COMPANIES
+        │                  │                  │
+   Publish Ideas       Showcase Labs      Discover Talent
+   Upload Projects     Collaborate         Sponsor Projects
+   Build Teams         Research            Recruit Students
+   Find Mentors        Partnerships        Solve Problems
+        │                  │                  │
+        └──────────────────┼──────────────────┘
+                           ↓
+                       INVESTORS
+                           │
+                    Discover Projects
+                    Evaluate Startups
+                    Invest / Fund
+                           ↓
+                     AI MATCHING
+                           │
+        ┌──────────────────┼──────────────────┐
+        ↓                  ↓                  ↓
+      Talent             Funding          Collaboration
+```
 
 ### 1. 🎓 Student Innovation Passport
-- **Innovation Passport ID** (e.g. `PASS-IN-2026-9080`)
-- Verified builder metrics: Projects, Innovations, Research Papers, GitHub Repos, Patents, Hackathons, Skills Matrix.
+- **Passport ID**: Unique verified digital identifier (e.g. `PASS-IN-2026-9080`).
+- **Verified Builder Metrics**: Projects, Innovations, Research Papers, GitHub Repos, Patents, Hackathons, Skills Matrix.
 - **Trust & Verification Matrix**: Student, College, Project Demo, GitHub, Faculty, Patent, Research, and Company verified badges.
 
 ### 2. ⚡ AI Innovation Scoring & Explainability
@@ -21,7 +54,7 @@ Innovation Exchange is a national-scale innovation marketplace and multi-dimensi
   - **Scalability** (0–100)
   - **Implementation** (0–100)
   - **Research Strength** (0–100)
-- **Transparent Score Explainability**: Gives clear, non-opaque reasoning explaining *why* each score was assigned.
+- **Transparent Score Explainability**: Provides clear, non-opaque reasoning explaining *why* each score was assigned.
 
 ### 3. 💼 Enterprise Company Discovery Portal
 - Natural language query search (*"Find students working on computer vision for agriculture"*).
@@ -39,7 +72,7 @@ Innovation Exchange is a national-scale innovation marketplace and multi-dimensi
 - Real-time RAG compatibility matcher connecting Student Projects ↔ Corporate Challenges ↔ VC Funds ↔ College Labs with match percentages and compatibility reasons.
 
 ### 7. 🕸️ Interactive Innovation Knowledge Graph
-- Canvas-based visualizer connecting *Ideas ↔ Students ↔ Colleges ↔ Companies ↔ Challenges ↔ Research ↔ Investors* with node drag, zoom, entity filters, and drawer relationship inspection.
+- Canvas-based visualizer connecting *Ideas ↔ Students ↔ Colleges ↔ Companies ↔ Challenges ↔ Research ↔ Investors* with node drag, zoom, entity filters, and relationship inspection drawers.
 
 ### 8. 🏆 Company Challenge Marketplace
 - Industry problem statements with cash rewards (e.g. ₹1,00,000 reward + Pilot opportunity), requirement tags, and student solution submitter.
@@ -49,36 +82,48 @@ Innovation Exchange is a national-scale innovation marketplace and multi-dimensi
 
 ---
 
-## 🛠️ Technology Stack
+## 🛠️ Technology Stack & Architecture
 
-- **Frontend**: React 18, TypeScript 5, Vite 6
-- **Styling**: TailwindCSS 3.4, Vanilla CSS Glassmorphism
-- **Icons**: Lucide React
-- **Canvas Engine**: HTML5 Canvas 2D Force-Directed Graph Engine
-- **Engine**: In-Browser Vector & RAG Matching Engine
+- **Frontend Framework**: React 18 with TypeScript 5
+- **Build Tooling**: Vite 6
+- **Styling**: Tailwind CSS 3.4 & Vanilla CSS Glassmorphism
+- **Iconography**: Lucide React
+- **Graph Visualizer**: Custom HTML5 Canvas 2D Force-Directed Graph Engine
+- **Search & AI**: In-browser vector query and RAG matching engine
 
 ---
 
 ## ⚡ Quick Start
 
 ```bash
-# Clone repository
+# 1. Clone repository
 git clone https://github.com/vijaymahes9080/Innovation-Exchange.git
 
-# Install dependencies
+# 2. Navigate to project directory
+cd Innovation-Exchange
+
+# 3. Install dependencies
 npm install
 
-# Run local development server
+# 4. Launch local development server
 npm run dev
 
-# Build for production
+# 5. Build for production
 npm run build
 ```
 
 ---
 
-## 📄 Author & License
+## 📂 Repository Core Files
 
-- **Lead Innovator**: Vijay Mahes (`Vijaypradhap2004@gmail.com`)
+- [`README.md`](file:///d:/intership/in/README.md) — Comprehensive project overview and architecture specs
+- [`LICENSE`](file:///d:/intership/in/LICENSE) — Official MIT License file
+- [`.gitignore`](file:///d:/intership/in/.gitignore) — Production-grade Git ignore patterns
+
+---
+
+## 📄 License & Author
+
+- **Lead Author & Developer**: Vijay Mahes ([Vijaypradhap2004@gmail.com](mailto:Vijaypradhap2004@gmail.com))
 - **Institution**: National Institute of Technology
-- **License**: MIT License
+- **License**: [MIT License](LICENSE)
